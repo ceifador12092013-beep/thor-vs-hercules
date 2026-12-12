@@ -14,7 +14,6 @@ jobs:
       - name: Extract corrected zip over repository root
         run: |
           set -e
-          ls -la
           rm -rf /tmp/extract && mkdir -p /tmp/extract
           unzip -o thor-vs-hercules-codigo-corrigido.zip -d /tmp/extract
           find /tmp/extract -maxdepth 2 | head -n 120
@@ -26,7 +25,15 @@ jobs:
           fi
           echo "SRC=$SRC"
           cp -a "$SRC"/. ./
-          rm -f thor-vs-hercules-codigo-corrigido.zip .github/workflows/extract-corrigido.yml
+          echo "===RENDER_YML_FROM_ZIP_BEGIN==="
+          cat .github/workflows/render.yml || true
+          echo "===RENDER_YML_FROM_ZIP_END==="
+          echo "===RENDER_DIFF_BEGIN==="
+          git diff -- .github/workflows/render.yml || true
+          echo "===RENDER_DIFF_END==="
+          git checkout HEAD -- .github/workflows/
+          git clean -fd .github/workflows/
+          rm -f thor-vs-hercules-codigo-corrigido.zip
           ls -la .github/workflows/
           test -f .github/workflows/render.yml
           grep -R "COMENTA" -n --exclude-dir=.git . | head -n 20 || true
