@@ -121,7 +121,7 @@ Saída: `thor-vs-hercules-final.mp4` (1080x1920, 30 fps, com áudio).
 | 09 | 4 s | Choque Mjolnir × clava, explosão, arena racha; "PERDIDO PRA SEMPRE"; TROVÃO 100% |
 | 10 | 4 s | Poeira baixa; "OS DOIS DE PÉ!" |
 | 11 | 4 s | Golpe final de Thor, Hércules cai; "NÃO SOBREVIVEU" |
-| 12 | 4,5 s | "THOR VENCE!" + CTA "COMENTA A DUPLA!" |
+| 12 | 4,5 s | "THOR VENCE!" + CTA "COMENTA A PRÓXIMA BATALHA!" |
 
 ## Frases na tela (estilo @roletadofolcloreofc, exatas/adaptadas)
 
@@ -130,7 +130,7 @@ atacante/defensor (é BATALHA). "ZÁS!" não existe no referencial — o impacto
 é "CRASH!" (amarelo, estilo quadrinhos, com linhas de movimento), a única
 onomatopeia vista nos vídeos. Faixa do cartão VS: "NÃO OLHE!". Textos por
 shot na tabela acima. Narração S12: "Thor vence! O deus do trovão!
-Comenta a dupla!"
+Comenta a próxima batalha!"
 
 ## Narração v2 por shot (texto exato)
 
@@ -147,7 +147,7 @@ Comenta a dupla!"
 | s09 | Martelo contra clava! Explosão! A arena racha! |
 | s10 | A poeira baixa! Os dois de pé! Isso não acabou! |
 | s11 | Golpe final de Thor! Hércules não sobreviveu! |
-| s12 | Thor vence! O deus do trovão! Comenta a dupla! |
+| s12 | Thor vence! O deus do trovão! Comenta a próxima batalha! |
 
 ## Licenças
 
@@ -156,3 +156,26 @@ Comenta a dupla!"
 - ffmpeg — LGPL/GPL (ferramenta de linha de comando)
 - Referências de estilo: https://www.youtube.com/shorts/6E9mlVPZFv4 e
   https://www.youtube.com/shorts/ta1H1XU7pJA
+
+## Correção armas na mão + efeitos por cor (2026-12-12)
+
+- **Armas seguradas de verdade**: Mjolnir e clava são props presos à mão
+  com `grab` + `fit` do animeStudio (cabo sobre a âncora da mão, mão por
+  cima do cabo) em todos os shots, inclusive cartões. Arremesso usa
+  `release` no instante em que a arma sai da mão; o Mjolnir volta voando
+  para a mão do Thor (S02), a clava ricocheteia e Hércules pega de volta
+  (S04), e no choque (S09) as duas voltam para as mãos dos donos. Ao cair,
+  a arma é solta no chão (`release` com `keep`) e pega de novo ao levantar
+  com `getUp` (S03) — nada flutua, nada teleporta. O clip `power` saiu:
+  nele as mãos vão para trás do corpo e a arma some; carga agora é
+  `stance` + aura na cor do personagem.
+- **Efeitos diferentes por habilidade, na cor do personagem**: Thor =
+  azul/branco elétrico (raios ramificados, esfera de tempestade azul com
+  nuvens, joelhada com descarga azul, bode com faíscas azuis, feixe azul
+  do Mjolnir); Hércules = laranja/bronze (clava com faíscas e onda de
+  choque laranja, pele do leão com brilho dourado, força bruta com
+  rachaduras e poeira bronze no chão). Sem efeito genérico amarelo e sem
+  raio na mão do Hércules.
+- CTA final no código: "COMENTA A PRÓXIMA BATALHA!".
+- `validate-scenes.mjs` compila as 15 cenas com o motor antes do render
+  (também no workflow) — erro tipo "face needs a getUp first" para aqui.

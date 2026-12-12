@@ -19,7 +19,16 @@
       "scale": 0.95
     }
   ],
-  "props": [],
+  "props": [
+    {
+      "id": "mjolnir",
+      "art": "<g>\n<rect x=\"-52\" y=\"-78\" width=\"104\" height=\"72\" rx=\"10\" fill=\"#8f96a3\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n<rect x=\"-52\" y=\"-78\" width=\"104\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#5c6270\" stroke-width=\"3\"/>\n<path d=\"M0 -62 L0 -22 M-8 -52 L0 -44 L8 -52\" stroke=\"#9fdcff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/>\n<rect x=\"-10\" y=\"-6\" width=\"20\" height=\"66\" rx=\"6\" fill=\"#6b4a2a\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n<rect x=\"-14\" y=\"52\" width=\"28\" height=\"14\" rx=\"5\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<g stroke=\"#59b7ff\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\">\n  <polyline points=\"-70,-40 -88,-58 -100,-44\"/>\n  <polyline points=\"70,-40 88,-58 100,-44\"/>\n</g>\n</g>",
+      "x": 0,
+      "y": 0,
+      "scale": 0.85,
+      "z": 6
+    }
+  ],
   "layers": [
     {
       "id": "card",
@@ -30,8 +39,43 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "grab",
+      "prop": "mjolnir",
+      "anchor": "handB",
+      "fit": [
+        {
+          "point": [
+            0,
+            28
+          ],
+          "anchor": "handB"
+        },
+        {
+          "point": [
+            0,
+            -40
+          ],
+          "angle": -50,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 0,
+      "actor": "thor",
       "action": "play",
       "clip": "stance"
+    },
+    {
+      "at": 0.3,
+      "action": "fx",
+      "type": "lightning",
+      "color": "#59b7ff",
+      "fill": "#dff3ff",
+      "actor": "thor",
+      "anchor": "handB",
+      "duration": 1.6,
+      "scale": 1.1
     }
   ]
 }

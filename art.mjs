@@ -4,6 +4,14 @@ export const INK = "#241f2e";
 export const GOLD = "#c9a227";
 export const YELLOW = "#ffd23f";
 export const ORANGE = "#ff9d00";
+// Cor de cada personagem (correção Daniel 2026-12-12): Thor = azul/branco
+// elétrico; Hércules = laranja/bronze. Nenhum efeito genérico amarelo.
+export const THOR_BLUE = "#59b7ff";
+export const THOR_DEEP = "#1e6fd9";
+export const THOR_ICE = "#dff3ff";
+export const HERC_ORANGE = "#ff8a2a";
+export const HERC_BRONZE = "#c97b2d";
+export const HERC_EMBER = "#ffb35c";
 
 const rune = (x, y, s, color, rot = 0) =>
   `<g stroke="${color}" stroke-width="${3 * s}" stroke-linecap="round" fill="none" transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
@@ -52,9 +60,9 @@ export function arenaSVG(cracked = false) {
   <ellipse cx="220" cy="205" rx="180" ry="38"/><ellipse cx="730" cy="355" rx="210" ry="40"/>
   <ellipse cx="950" cy="545" rx="170" ry="38"/>
 </g>
-<polyline points="180,60 150,140 175,130 140,230 165,225 190,300" fill="none" stroke="#ffe97a" stroke-width="6" stroke-linejoin="round" opacity="0.9"/>
+<polyline points="180,60 150,140 175,130 140,230 165,225 190,300" fill="none" stroke="#9fdcff" stroke-width="6" stroke-linejoin="round" opacity="0.9"/>
 <polyline points="180,60 150,140 175,130 140,230 165,225 190,300" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
-<polyline points="900,120 880,190 905,180 875,270" fill="none" stroke="#ffe97a" stroke-width="5" stroke-linejoin="round" opacity="0.7"/>
+<polyline points="900,120 880,190 905,180 875,270" fill="none" stroke="#9fdcff" stroke-width="5" stroke-linejoin="round" opacity="0.7"/>
 <g>
   <polygon points="60,1250 150,980 240,1250" fill="#101a2a"/>
   <polygon points="120,1250 200,1020 280,1250" fill="#152238"/>
@@ -110,10 +118,10 @@ ${crack}
 export const MJOLNIR = `<g>
 <rect x="-52" y="-78" width="104" height="72" rx="10" fill="#8f96a3" stroke="${INK}" stroke-width="4"/>
 <rect x="-52" y="-78" width="104" height="72" rx="10" fill="none" stroke="#5c6270" stroke-width="3"/>
-<path d="M0 -62 L0 -22 M-8 -52 L0 -44 L8 -52" stroke="${GOLD}" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M0 -62 L0 -22 M-8 -52 L0 -44 L8 -52" stroke="#9fdcff" stroke-width="5" fill="none" stroke-linecap="round"/>
 <rect x="-10" y="-6" width="20" height="66" rx="6" fill="#6b4a2a" stroke="${INK}" stroke-width="4"/>
 <rect x="-14" y="52" width="28" height="14" rx="5" fill="${GOLD}" stroke="${INK}" stroke-width="3"/>
-<g stroke="#ffd23f" stroke-width="4" stroke-linecap="round" fill="none">
+<g stroke="#59b7ff" stroke-width="4" stroke-linecap="round" fill="none">
   <polyline points="-70,-40 -88,-58 -100,-44"/>
   <polyline points="70,-40 88,-58 100,-44"/>
 </g>
@@ -128,6 +136,9 @@ export const CLUB = `<g>
 <circle cx="-10" cy="20" r="6" fill="#54371d" stroke="${INK}" stroke-width="2"/>
 <circle cx="10" cy="90" r="7" fill="#54371d" stroke="${INK}" stroke-width="2"/>
 <path d="M-14 -150 L-4 -100 M12 -100 L2 -40" stroke="#54371d" stroke-width="3" fill="none"/>
+<rect x="-17" y="-96" width="34" height="14" rx="4" fill="#c97b2d" stroke="${INK}" stroke-width="3"/>
+<rect x="-14" y="128" width="28" height="13" rx="4" fill="#c97b2d" stroke="${INK}" stroke-width="3"/>
+<g fill="#ff8a2a"><circle cx="-22" cy="-150" r="4"/><circle cx="20" cy="-110" r="3.5"/><circle cx="-19" cy="-30" r="3.5"/><circle cx="18" cy="40" r="4"/></g>
 </g>`;
 
 // Bode de Thor (Tanngrisnir/Tanngnjóstr): corpo cinza, chifres, barba.
@@ -142,6 +153,9 @@ export const GOAT = `<g>
 <path d="M-70 -8 Q-64 8 -58 -6" stroke="#8a6d3a" stroke-width="3" fill="none"/>
 <path d="M-52 30 L-52 52 M-20 38 L-20 52 M20 38 L20 52 M52 30 L52 52" stroke="#8a8378" stroke-width="10" stroke-linecap="round"/>
 <path d="M62 -10 Q84 -20 78 6 Q66 14 58 2 Z" fill="#b8b0a4" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+<g stroke="#59b7ff" stroke-width="3.5" stroke-linecap="round" fill="none">
+  <polyline points="-84,-62 -96,-78 -106,-66"/><polyline points="30,-52 42,-68 54,-56"/><polyline points="-6,48 -16,62 -28,54"/>
+</g>
 </g>`;
 
 // Pele do leão de Nemeia como bloqueio: círculo tawny com focinho de leão.
@@ -155,35 +169,80 @@ export const LIONSKIN = `<g>
 <ellipse cx="0" cy="8" rx="12" ry="8" fill="#8a6d1a" stroke="${INK}" stroke-width="2.5"/>
 <path d="M0 16 L0 30 M0 30 L-12 40 M0 30 L12 40" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>
 <path d="M-40 -60 Q-30 -75 -14 -68 M40 -60 Q30 -75 14 -68" stroke="#8a6d1a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g stroke="#ffb35c" stroke-width="7" stroke-linecap="round">
+  <path d="M0 -118 L0 -96 M84 -84 L68 -68 M118 0 L96 0 M84 84 L68 68 M0 118 L0 96 M-84 84 L-68 68 M-118 0 L-96 0 M-84 -84 L-68 -68"/>
+</g>
+<circle r="104" fill="none" stroke="#ffd98a" stroke-width="5" opacity="0.85"/>
 </g>`;
 
 export const BOLT = `<g>
-<circle r="105" fill="${YELLOW}" opacity="0.18"/>
-<polygon points="10,-95 34,-30 16,-28 40,55 -6,-18 10,-20 -14,-95" fill="${YELLOW}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
-<polygon points="10,-80 24,-35 12,-33 26,35 0,-12 10,-14 -2,-80" fill="#ffffff" opacity="0.85"/>
-<polyline points="34,-30 62,-10 78,-34" fill="none" stroke="${YELLOW}" stroke-width="6" stroke-linecap="round"/>
-<polyline points="-14,-95 -40,-70 -58,-88" fill="none" stroke="${YELLOW}" stroke-width="6" stroke-linecap="round"/>
-<polyline points="40,55 66,72 84,56" fill="none" stroke="${YELLOW}" stroke-width="6" stroke-linecap="round"/>
-<polyline points="-6,-18 -34,4 -52,-12" fill="none" stroke="${YELLOW}" stroke-width="6" stroke-linecap="round"/>
+<circle r="105" fill="#59b7ff" opacity="0.18"/>
+<polygon points="10,-95 34,-30 16,-28 40,55 -6,-18 10,-20 -14,-95" fill="#59b7ff" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="10,-80 24,-35 12,-33 26,35 0,-12 10,-14 -2,-80" fill="#ffffff" opacity="0.9"/>
+<g fill="none" stroke="#9fdcff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <polyline points="34,-30 62,-10 78,-34"/><polyline points="-14,-95 -40,-70 -58,-88"/>
+  <polyline points="40,55 66,72 84,56"/><polyline points="-6,-18 -34,4 -52,-12"/>
+  <polyline points="16,-28 44,-52 66,-46"/><polyline points="-6,-18 -28,-44 -48,-40"/>
+</g>
 </g>`;
 
 export const FLAME = `<g>
 <path d="M0,-75 C28,-30 40,0 32,42 C27,62 13,75 0,75 C-13,75 -27,62 -32,42 C-40,0 -28,-30 0,-75 Z" fill="#ff9d00" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
 <path d="M0,-30 C16,-5 22,12 17,35 C14,48 6,55 0,55 C-6,55 -14,48 -17,35 C-22,12 -16,-5 0,-30 Z" fill="#ffd23f"/>
 </g>`;
+export const FLAME_BLUE = `<g>
+<path d="M0,-75 C28,-30 40,0 32,42 C27,62 13,75 0,75 C-13,75 -27,62 -32,42 C-40,0 -28,-30 0,-75 Z" fill="#1e6fd9" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+<path d="M0,-30 C16,-5 22,12 17,35 C14,48 6,55 0,55 C-6,55 -14,48 -17,35 C-22,12 -16,-5 0,-30 Z" fill="#9fdcff"/>
+</g>`;
+// Onda de choque laranja da clava / força bruta de Hércules.
+export const SHOCK_ORANGE = `<g fill="none" stroke-linecap="round">
+<ellipse rx="150" ry="46" stroke="#ff8a2a" stroke-width="13" opacity="0.9"/>
+<ellipse rx="108" ry="32" stroke="#ffb35c" stroke-width="9" opacity="0.9"/>
+<ellipse rx="64" ry="19" stroke="#ffe0b3" stroke-width="6"/>
+<g stroke="#ff8a2a" stroke-width="8">
+  <path d="M-150 0 L-196 -18 M150 0 L196 -18 M-96 -34 L-126 -66 M96 -34 L126 -66 M0 -46 L0 -86"/>
+</g>
+</g>`;
+// Rachaduras laranja/bronze no chão (força bruta).
+export const CRACK_ORANGE = `<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<polyline points="0,0 -70,26 -130,18 -210,52" stroke="#3a2410" stroke-width="11"/>
+<polyline points="0,0 74,22 138,12 216,46" stroke="#3a2410" stroke-width="11"/>
+<polyline points="0,0 -34,44 -88,74" stroke="#3a2410" stroke-width="8"/>
+<polyline points="0,0 40,48 96,80" stroke="#3a2410" stroke-width="8"/>
+<polyline points="0,0 -70,26 -130,18 -210,52" stroke="#ff8a2a" stroke-width="3.5"/>
+<polyline points="0,0 74,22 138,12 216,46" stroke="#ff8a2a" stroke-width="3.5"/>
+<polyline points="0,0 -34,44 -88,74" stroke="#ffb35c" stroke-width="2.5"/>
+<polyline points="0,0 40,48 96,80" stroke="#ffb35c" stroke-width="2.5"/>
+</g>`;
+export const DUST_ORANGE = `<g fill="#c98a4a">
+<ellipse cx="-90" cy="10" rx="70" ry="34" opacity="0.8"/>
+<ellipse cx="0" cy="-16" rx="90" ry="44" opacity="0.85"/>
+<ellipse cx="95" cy="8" rx="66" ry="30" opacity="0.8"/>
+<ellipse cx="-40" cy="28" rx="60" ry="26" opacity="0.65"/>
+<ellipse cx="50" cy="30" rx="58" ry="24" opacity="0.65"/>
+</g>`;
 export const BOLT_WHITE = `<g>
-<polygon points="10,-60 -25,10 -5,10 -15,60 25,-10 5,-10 15,-60" fill="#ffffff" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="10,-60 -25,10 -5,10 -15,60 25,-10 5,-10 15,-60" fill="#dff3ff" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
 </g>`;
 
 export const SPHERE = `<g>
-<circle r="130" fill="${YELLOW}" opacity="0.25"/>
-<circle r="105" fill="${YELLOW}" opacity="0.45"/>
-<circle r="80" fill="#fff3b0"/>
-<circle r="55" fill="#ffffff"/>
-<g stroke="${YELLOW}" stroke-width="7" stroke-linecap="round" fill="none">
-  <polyline points="-95,-40 -60,-10 -80,30"/>
-  <polyline points="90,-50 60,-5 85,25"/>
+<circle r="140" fill="#1e6fd9" opacity="0.22"/>
+<circle r="112" fill="#59b7ff" opacity="0.4"/>
+<circle r="84" fill="#bfe6ff"/>
+<circle r="56" fill="#ffffff"/>
+<g fill="#2c4a66" opacity="0.9">
+  <ellipse cx="-72" cy="-78" rx="62" ry="26"/><ellipse cx="66" cy="-86" rx="70" ry="28"/>
+  <ellipse cx="0" cy="-108" rx="76" ry="30"/><ellipse cx="-96" cy="30" rx="48" ry="20"/>
+  <ellipse cx="98" cy="22" rx="50" ry="21"/>
+</g>
+<g fill="none" stroke="#dff3ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <polyline points="-95,-40 -60,-10 -80,30 -52,58"/>
+  <polyline points="90,-50 60,-5 85,25 58,62"/>
   <polyline points="-20,95 0,60 25,90"/>
+  <polyline points="0,-120 -16,-84 8,-78 -10,-44"/>
+</g>
+<g fill="none" stroke="#59b7ff" stroke-width="4" stroke-linecap="round">
+  <polyline points="-60,-10 -96,6"/><polyline points="60,-5 98,-22"/><polyline points="0,60 -34,84"/>
 </g>
 </g>`;
 
@@ -208,8 +267,8 @@ export function meter(pct) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
 <text x="540" y="64" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="900" letter-spacing="6" fill="#ffffff" stroke="#111111" stroke-width="7" paint-order="stroke">TROVÃO</text>
 <rect x="290" y="82" width="500" height="36" rx="18" fill="#000000" opacity="0.55" stroke="#ffffff" stroke-width="4"/>
-<rect x="298" y="90" width="${w}" height="20" rx="10" fill="${YELLOW}"/>
-<text x="810" y="112" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="900" fill="${YELLOW}" stroke="#111111" stroke-width="6" paint-order="stroke">${pct}%</text>
+<rect x="298" y="90" width="${w}" height="20" rx="10" fill="#59b7ff"/>
+<text x="810" y="112" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="900" fill="#9fdcff" stroke="#111111" stroke-width="6" paint-order="stroke">${pct}%</text>
 </svg>`;
 }
 
