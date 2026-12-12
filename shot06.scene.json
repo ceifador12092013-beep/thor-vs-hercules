@@ -54,6 +54,18 @@
   "script": [
     {
       "at": 0,
+      "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
       "actor": "hercules",
       "action": "play",
       "clip": "stance"
@@ -63,6 +75,12 @@
       "actor": "thor",
       "action": "play",
       "clip": "power"
+    },
+    {
+      "at": 0.8,
+      "actor": "thor",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 0.8,
@@ -101,22 +119,10 @@
       "scale": 1
     },
     {
-      "at": 1.2,
-      "actor": "hercules",
-      "action": "walkTo",
-      "x": 560,
-      "y": 1640,
-      "duration": 2,
-      "clip": "walk"
-    },
-    {
-      "at": 1.2,
+      "at": 1.25,
       "actor": "thor",
-      "action": "walkTo",
-      "x": 220,
-      "y": 1640,
-      "duration": 2,
-      "clip": "walk"
+      "action": "play",
+      "clip": "stance"
     },
     {
       "at": 3.2,
@@ -124,5 +130,272 @@
       "action": "play",
       "clip": "power"
     }
-  ]
+  ],
+  "tracks": {
+    "props.lionskin.x": [
+      [
+        0,
+        725
+      ],
+      [
+        0.65,
+        650,
+        "easeOut"
+      ],
+      [
+        0.8,
+        650
+      ],
+      [
+        1.05,
+        692,
+        "easeOut"
+      ],
+      [
+        1.3,
+        692
+      ],
+      [
+        1.65,
+        602,
+        "easeOut"
+      ],
+      [
+        1.85,
+        602
+      ],
+      [
+        2.2,
+        512,
+        "easeOut"
+      ],
+      [
+        2.4,
+        512
+      ],
+      [
+        2.75,
+        442,
+        "easeOut"
+      ],
+      [
+        4,
+        442
+      ]
+    ],
+    "props.lionskin.y": [
+      [
+        0,
+        1480
+      ],
+      [
+        0.65,
+        1350,
+        "easeOut"
+      ],
+      [
+        4,
+        1350
+      ]
+    ],
+    "props.lionskin.scale": [
+      [
+        0,
+        0.7
+      ],
+      [
+        0.65,
+        1.05,
+        "easeOut"
+      ],
+      [
+        0.8,
+        1.05
+      ],
+      [
+        0.95,
+        1.15,
+        "easeOut"
+      ],
+      [
+        1.2,
+        1.05,
+        "easeIn"
+      ],
+      [
+        4,
+        1.05
+      ]
+    ],
+    "props.lionskin.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        0.15,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        770
+      ],
+      [
+        0.8,
+        770
+      ],
+      [
+        1.05,
+        812,
+        "easeOut"
+      ],
+      [
+        1.3,
+        812
+      ],
+      [
+        1.65,
+        722,
+        "easeOut"
+      ],
+      [
+        1.85,
+        722
+      ],
+      [
+        2.2,
+        632,
+        "easeOut"
+      ],
+      [
+        2.4,
+        632
+      ],
+      [
+        2.75,
+        562,
+        "easeOut"
+      ],
+      [
+        4,
+        562
+      ]
+    ],
+    "actors.hercules.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.3,
+        1640
+      ],
+      [
+        1.48,
+        1620,
+        "easeOut"
+      ],
+      [
+        1.65,
+        1640,
+        "easeIn"
+      ],
+      [
+        1.85,
+        1640
+      ],
+      [
+        2.02,
+        1620,
+        "easeOut"
+      ],
+      [
+        2.2,
+        1640,
+        "easeIn"
+      ],
+      [
+        2.4,
+        1640
+      ],
+      [
+        2.58,
+        1620,
+        "easeOut"
+      ],
+      [
+        2.75,
+        1640,
+        "easeIn"
+      ]
+    ],
+    "actors.thor.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1.25,
+        310
+      ],
+      [
+        1.55,
+        262,
+        "easeOut"
+      ],
+      [
+        1.9,
+        262
+      ],
+      [
+        2.2,
+        220,
+        "easeOut"
+      ],
+      [
+        4,
+        220
+      ]
+    ],
+    "actors.thor.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.25,
+        1640
+      ],
+      [
+        1.4,
+        1622,
+        "easeOut"
+      ],
+      [
+        1.55,
+        1640,
+        "easeIn"
+      ],
+      [
+        1.9,
+        1640
+      ],
+      [
+        2.05,
+        1622,
+        "easeOut"
+      ],
+      [
+        2.2,
+        1640,
+        "easeIn"
+      ]
+    ]
+  }
 }

@@ -46,6 +46,18 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
       "action": "play",
       "clip": "power"
     },
@@ -53,7 +65,7 @@
       "at": 0,
       "actor": "hercules",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0,
@@ -61,6 +73,20 @@
       "action": "set",
       "channel": "controls.emotion",
       "value": "angry"
+    },
+    {
+      "at": 0.7,
+      "actor": "thor",
+      "action": "afterimage",
+      "duration": 0.4,
+      "count": 4,
+      "color": "#ffd23f"
+    },
+    {
+      "at": 1.2,
+      "actor": "thor",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 1.2,
@@ -109,10 +135,96 @@
       "amount": 16
     },
     {
+      "at": 2.3,
+      "actor": "thor",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 3,
       "actor": "thor",
       "action": "play",
       "clip": "pointUp"
     }
-  ]
+  ],
+  "tracks": {
+    "actors.thor.x": [
+      [
+        0,
+        310
+      ],
+      [
+        0.7,
+        310
+      ],
+      [
+        1.05,
+        392,
+        "easeOut"
+      ],
+      [
+        4,
+        392
+      ]
+    ],
+    "actors.thor.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        0.7,
+        1640
+      ],
+      [
+        0.88,
+        1620,
+        "easeOut"
+      ],
+      [
+        1.05,
+        1640,
+        "easeIn"
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.4,
+        770
+      ],
+      [
+        1.75,
+        842,
+        "easeOut"
+      ],
+      [
+        4,
+        842
+      ]
+    ],
+    "actors.hercules.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.4,
+        1640
+      ],
+      [
+        1.58,
+        1606,
+        "easeOut"
+      ],
+      [
+        1.8,
+        1640,
+        "easeIn"
+      ]
+    ]
+  }
 }

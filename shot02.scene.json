@@ -55,6 +55,18 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
       "action": "play",
       "clip": "power"
     },
@@ -62,7 +74,13 @@
       "at": 0,
       "actor": "hercules",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
+    },
+    {
+      "at": 1.2,
+      "actor": "thor",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 1.2,
@@ -74,7 +92,7 @@
       "scale": 1.6
     },
     {
-      "at": 1.7,
+      "at": 1.55,
       "actor": "hercules",
       "action": "play",
       "clip": "scared"
@@ -98,6 +116,24 @@
       "scale": 1.5
     },
     {
+      "at": 1.9,
+      "actor": "hercules",
+      "action": "play",
+      "clip": "knocked"
+    },
+    {
+      "at": 2.2,
+      "actor": "thor",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 2.8,
+      "actor": "hercules",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 1,
       "action": "camera",
       "x": 700,
@@ -117,32 +153,52 @@
   "tracks": {
     "props.mjolnir.x": [
       [
+        0,
+        420
+      ],
+      [
         1.2,
         420
       ],
       [
         1.9,
-        700
+        700,
+        "easeIn"
       ]
     ],
     "props.mjolnir.y": [
+      [
+        0,
+        1386
+      ],
       [
         1.2,
         1386
       ],
       [
+        1.55,
+        1240,
+        "easeOut"
+      ],
+      [
         1.9,
-        1300
+        1300,
+        "easeIn"
       ]
     ],
     "props.mjolnir.rotation": [
+      [
+        0,
+        0
+      ],
       [
         1.2,
         0
       ],
       [
         1.9,
-        360
+        720,
+        "easeIn"
       ]
     ],
     "props.mjolnir.opacity": [
@@ -165,6 +221,65 @@
       [
         2.1,
         0
+      ]
+    ],
+    "actors.thor.x": [
+      [
+        0,
+        310
+      ],
+      [
+        0.9,
+        282,
+        "easeOut"
+      ],
+      [
+        1.2,
+        330,
+        "easeIn"
+      ],
+      [
+        4,
+        330
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.9,
+        770
+      ],
+      [
+        2.25,
+        820,
+        "easeOut"
+      ],
+      [
+        4,
+        820
+      ]
+    ],
+    "actors.hercules.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.9,
+        1640
+      ],
+      [
+        2.05,
+        1612,
+        "easeOut"
+      ],
+      [
+        2.3,
+        1640,
+        "easeIn"
       ]
     ]
   }

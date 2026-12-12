@@ -53,6 +53,24 @@
   ],
   "script": [
     {
+      "at": 0,
+      "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 0.2,
       "actor": "hercules",
       "action": "fall",
@@ -64,7 +82,7 @@
       "actor": "hercules",
       "action": "play",
       "clip": "down",
-      "duration": 2.6
+      "duration": 2.5
     },
     {
       "at": 1,
@@ -76,17 +94,30 @@
       "scale": 1.5
     },
     {
-      "at": 1.2,
+      "at": 1.4,
       "actor": "thor",
       "action": "play",
       "clip": "cheer"
     },
     {
-      "at": 2.8,
+      "at": 2.7,
       "actor": "hercules",
       "action": "play",
       "clip": "rise",
-      "duration": 1.2
+      "duration": 1,
+      "speed": 1.2
+    },
+    {
+      "at": 2.6,
+      "actor": "thor",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.7,
+      "actor": "hercules",
+      "action": "play",
+      "clip": "stance"
     }
   ],
   "tracks": {
@@ -110,6 +141,49 @@
       [
         3.8,
         0
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        770
+      ],
+      [
+        0.2,
+        770
+      ],
+      [
+        1,
+        812,
+        "easeOut"
+      ],
+      [
+        3.7,
+        812
+      ],
+      [
+        4,
+        778,
+        "easeOut"
+      ]
+    ],
+    "actors.thor.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        1.35,
+        348,
+        "easeOut"
+      ],
+      [
+        4,
+        348
       ]
     ]
   }

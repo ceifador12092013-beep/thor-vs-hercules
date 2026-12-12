@@ -55,11 +55,35 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
+      "action": "play",
+      "clip": "knocked"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "play",
+      "clip": "knocked"
+    },
+    {
+      "at": 1.2,
+      "actor": "thor",
       "action": "play",
       "clip": "idle"
     },
     {
-      "at": 0,
+      "at": 1.2,
       "actor": "hercules",
       "action": "play",
       "clip": "idle"
@@ -127,6 +151,44 @@
       [
         3.8,
         0.15
+      ]
+    ],
+    "actors.thor.x": [
+      [
+        0,
+        310
+      ],
+      [
+        3,
+        310
+      ],
+      [
+        3.35,
+        352,
+        "easeOut"
+      ],
+      [
+        4,
+        352
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        770
+      ],
+      [
+        3,
+        770
+      ],
+      [
+        3.35,
+        728,
+        "easeOut"
+      ],
+      [
+        4,
+        728
       ]
     ]
   }

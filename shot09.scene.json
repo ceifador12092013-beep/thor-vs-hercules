@@ -65,6 +65,18 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
       "action": "play",
       "clip": "power"
     },
@@ -73,6 +85,34 @@
       "actor": "hercules",
       "action": "play",
       "clip": "power"
+    },
+    {
+      "at": 1.2,
+      "actor": "thor",
+      "action": "afterimage",
+      "duration": 0.7,
+      "count": 4,
+      "color": "#ffd23f"
+    },
+    {
+      "at": 1.2,
+      "actor": "hercules",
+      "action": "afterimage",
+      "duration": 0.7,
+      "count": 4,
+      "color": "#ff7a5c"
+    },
+    {
+      "at": 1.55,
+      "actor": "thor",
+      "action": "play",
+      "clip": "punch"
+    },
+    {
+      "at": 1.55,
+      "actor": "hercules",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 2,
@@ -118,16 +158,28 @@
       "color": "#8a7a5a"
     },
     {
-      "at": 3.2,
+      "at": 2,
       "actor": "thor",
       "action": "play",
       "clip": "knocked"
     },
     {
-      "at": 3.2,
+      "at": 2,
       "actor": "hercules",
       "action": "play",
       "clip": "knocked"
+    },
+    {
+      "at": 3.1,
+      "actor": "thor",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.1,
+      "actor": "hercules",
+      "action": "play",
+      "clip": "stance"
     }
   ],
   "tracks": {
@@ -137,8 +189,14 @@
         480
       ],
       [
-        1.8,
-        540
+        1.2,
+        462,
+        "easeOut"
+      ],
+      [
+        2,
+        540,
+        "easeIn"
       ]
     ],
     "props.club.x": [
@@ -147,8 +205,46 @@
         600
       ],
       [
-        1.8,
-        540
+        1.2,
+        618,
+        "easeOut"
+      ],
+      [
+        2,
+        540,
+        "easeIn"
+      ]
+    ],
+    "props.mjolnir.rotation": [
+      [
+        0,
+        -70
+      ],
+      [
+        1.2,
+        -95,
+        "easeOut"
+      ],
+      [
+        2,
+        15,
+        "easeIn"
+      ]
+    ],
+    "props.club.rotation": [
+      [
+        0,
+        60
+      ],
+      [
+        1.2,
+        85,
+        "easeOut"
+      ],
+      [
+        2,
+        -15,
+        "easeIn"
       ]
     ],
     "props.mjolnir.opacity": [
@@ -157,11 +253,11 @@
         1
       ],
       [
-        1.9,
+        2,
         1
       ],
       [
-        2,
+        2.05,
         0
       ]
     ],
@@ -171,12 +267,110 @@
         1
       ],
       [
-        1.9,
+        2,
         1
       ],
       [
-        2,
+        2.05,
         0
+      ]
+    ],
+    "actors.thor.x": [
+      [
+        0,
+        420
+      ],
+      [
+        1.2,
+        398,
+        "easeOut"
+      ],
+      [
+        1.95,
+        472,
+        "easeIn"
+      ],
+      [
+        2,
+        472
+      ],
+      [
+        2.45,
+        332,
+        "easeOut"
+      ],
+      [
+        4,
+        332
+      ]
+    ],
+    "actors.thor.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        2,
+        1640
+      ],
+      [
+        2.2,
+        1596,
+        "easeOut"
+      ],
+      [
+        2.5,
+        1640,
+        "easeIn"
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        660
+      ],
+      [
+        1.2,
+        682,
+        "easeOut"
+      ],
+      [
+        1.95,
+        608,
+        "easeIn"
+      ],
+      [
+        2,
+        608
+      ],
+      [
+        2.45,
+        748,
+        "easeOut"
+      ],
+      [
+        4,
+        748
+      ]
+    ],
+    "actors.hercules.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        2,
+        1640
+      ],
+      [
+        2.2,
+        1596,
+        "easeOut"
+      ],
+      [
+        2.5,
+        1640,
+        "easeIn"
       ]
     ]
   }

@@ -46,29 +46,53 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0,
       "actor": "hercules",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0.8,
       "actor": "thor",
-      "action": "walkTo",
-      "x": 600,
-      "y": 1640,
-      "duration": 0.7,
-      "clip": "run"
+      "action": "play",
+      "clip": "power"
     },
     {
-      "at": 1.5,
+      "at": 1.15,
+      "actor": "thor",
+      "action": "afterimage",
+      "duration": 0.45,
+      "count": 4,
+      "color": "#ffd23f"
+    },
+    {
+      "at": 1.3,
       "actor": "thor",
       "action": "play",
-      "clip": "punch"
+      "clip": "jump"
+    },
+    {
+      "at": 1.45,
+      "actor": "thor",
+      "action": "play",
+      "clip": "punch",
+      "layer": 1
     },
     {
       "at": 1.6,
@@ -116,7 +140,7 @@
       "scale": 1.2
     },
     {
-      "at": 1.7,
+      "at": 1.6,
       "actor": "hercules",
       "action": "play",
       "clip": "knocked"
@@ -128,19 +152,165 @@
       "amount": 14
     },
     {
-      "at": 2.8,
-      "actor": "hercules",
+      "at": 2.2,
+      "actor": "thor",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
-      "at": 3,
-      "actor": "thor",
-      "action": "walkTo",
-      "x": 480,
-      "y": 1640,
-      "duration": 0.8,
-      "clip": "walk"
+      "at": 2.6,
+      "actor": "hercules",
+      "action": "play",
+      "clip": "stance"
     }
-  ]
+  ],
+  "tracks": {
+    "actors.thor.x": [
+      [
+        0,
+        480
+      ],
+      [
+        1.15,
+        480
+      ],
+      [
+        1.45,
+        600,
+        "easeIn"
+      ],
+      [
+        2.6,
+        600
+      ],
+      [
+        2.95,
+        522,
+        "easeOut"
+      ],
+      [
+        3.2,
+        522
+      ],
+      [
+        3.5,
+        480,
+        "easeOut"
+      ],
+      [
+        4,
+        480
+      ]
+    ],
+    "actors.thor.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.3,
+        1640
+      ],
+      [
+        1.6,
+        1490,
+        "easeOut"
+      ],
+      [
+        1.95,
+        1640,
+        "easeIn"
+      ],
+      [
+        2.6,
+        1640
+      ],
+      [
+        2.78,
+        1622,
+        "easeOut"
+      ],
+      [
+        2.95,
+        1640,
+        "easeIn"
+      ],
+      [
+        3.2,
+        1640
+      ],
+      [
+        3.35,
+        1622,
+        "easeOut"
+      ],
+      [
+        3.5,
+        1640,
+        "easeIn"
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        700
+      ],
+      [
+        1.6,
+        700
+      ],
+      [
+        1.95,
+        792,
+        "easeOut"
+      ],
+      [
+        2.8,
+        792
+      ],
+      [
+        3.15,
+        742,
+        "easeOut"
+      ],
+      [
+        4,
+        742
+      ]
+    ],
+    "actors.hercules.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.6,
+        1640
+      ],
+      [
+        1.78,
+        1604,
+        "easeOut"
+      ],
+      [
+        2,
+        1640,
+        "easeIn"
+      ],
+      [
+        2.8,
+        1640
+      ],
+      [
+        2.98,
+        1622,
+        "easeOut"
+      ],
+      [
+        3.15,
+        1640,
+        "easeIn"
+      ]
+    ]
+  }
 }

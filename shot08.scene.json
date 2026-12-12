@@ -46,6 +46,18 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
       "action": "play",
       "clip": "power"
     },
@@ -95,5 +107,85 @@
       "zoom": 0.92,
       "duration": 4
     }
-  ]
+  ],
+  "tracks": {
+    "actors.thor.x": [
+      [
+        0,
+        310
+      ],
+      [
+        0.9,
+        310
+      ],
+      [
+        1.25,
+        362,
+        "easeOut"
+      ],
+      [
+        4,
+        362
+      ]
+    ],
+    "actors.thor.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        0.9,
+        1640
+      ],
+      [
+        1.08,
+        1622,
+        "easeOut"
+      ],
+      [
+        1.25,
+        1640,
+        "easeIn"
+      ]
+    ],
+    "actors.hercules.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.1,
+        770
+      ],
+      [
+        1.45,
+        718,
+        "easeOut"
+      ],
+      [
+        4,
+        718
+      ]
+    ],
+    "actors.hercules.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.1,
+        1640
+      ],
+      [
+        1.28,
+        1622,
+        "easeOut"
+      ],
+      [
+        1.45,
+        1640,
+        "easeIn"
+      ]
+    ]
+  }
 }

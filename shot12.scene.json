@@ -60,6 +60,18 @@
     {
       "at": 0,
       "actor": "thor",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hercules",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "thor",
       "action": "play",
       "clip": "cheer"
     },
@@ -92,5 +104,60 @@
       "duration": 1.5,
       "scale": 1.2
     }
-  ]
+  ],
+  "tracks": {
+    "props.mjolnir.y": [
+      [
+        0,
+        1000
+      ],
+      [
+        1.5,
+        1000
+      ],
+      [
+        1.9,
+        905,
+        "easeOut"
+      ],
+      [
+        4.5,
+        905
+      ]
+    ],
+    "props.mjolnir.rotation": [
+      [
+        0,
+        -30
+      ],
+      [
+        1.5,
+        -30
+      ],
+      [
+        1.9,
+        -55,
+        "easeOut"
+      ],
+      [
+        4.5,
+        -55
+      ]
+    ],
+    "actors.thor.x": [
+      [
+        0,
+        310
+      ],
+      [
+        0.4,
+        372,
+        "easeOut"
+      ],
+      [
+        4.5,
+        372
+      ]
+    ]
+  }
 }
