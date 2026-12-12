@@ -1,0 +1,38 @@
+name: Extract corrigido
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract corrected zip over repository root
+        run: |
+          set -e
+          ls -la
+          rm -rf /tmp/extract && mkdir -p /tmp/extract
+          unzip -o thor-vs-hercules-codigo-corrigido.zip -d /tmp/extract
+          find /tmp/extract -maxdepth 2 | head -n 120
+          SRC=/tmp/extract
+          count=$(find /tmp/extract -mindepth 1 -maxdepth 1 | wc -l)
+          if [ "$count" -eq 1 ]; then
+            only=$(find /tmp/extract -mindepth 1 -maxdepth 1)
+            if [ -d "$only" ] && { [ -f "$only/package.json" ] || [ -d "$only/.github" ]; }; then SRC="$only"; fi
+          fi
+          echo "SRC=$SRC"
+          cp -a "$SRC"/. ./
+          rm -f thor-vs-hercules-codigo-corrigido.zip .github/workflows/extract-corrigido.yml
+          ls -la .github/workflows/
+          test -f .github/workflows/render.yml
+          grep -R "COMENTA" -n --exclude-dir=.git . | head -n 20 || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Versao corrigida: Mjolnir e clava nas maos, efeitos por cor, CTA comenta proxima batalha (sem audio, 61s, legendas)" || echo "no changes"
+          git push
